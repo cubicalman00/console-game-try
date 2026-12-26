@@ -17,6 +17,12 @@ requirements:
 
 6. this is a simple thing don't except more guys.
 
+
+	or 
+
+just run the run_game(this is only for windows)
+
+
 try this out.
 
 Thank You.
