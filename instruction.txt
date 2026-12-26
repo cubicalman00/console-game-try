@@ -1,0 +1,27 @@
+hi this is Chen Yahweh F, where i used 'ncurses.h' file and created this 
+and i want my friends to know and experience this.
+
+requirements:
+
+1. go to power shell and type this:
+
+	"wsl --install"
+
+2. now type 'wsl' , if you already have any wsl just skip steps 1 and 2.
+
+3. come to this path where you have this file 'game'.
+
+4. type './game' .
+
+5.keys a,s,d,w and q for quit.
+
+6. this is a simple thing don't except more guys.
+
+try this out.
+
+Thank You.
+
+
+
+if any problem
+mail : cubicalman00@gmail.com
