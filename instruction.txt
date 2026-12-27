@@ -5,23 +5,26 @@ requirements:
 
 1. go to power shell and type this:
 
-	"wsl --install"
+	"wsl --install -d ubuntu" or Debian ....
 
 2. now type 'wsl' , if you already have any wsl just skip steps 1 and 2.
 
-3. come to this path where you have this file 'game'.
+3. now type "sudo apt install libncurses6" or "sudo pacman -S libncurses6"
+   and type your password.
 
-4. type './game' .
+4. come to this path where you have this file 'game'.
 
-5.keys a,s,d,w and q for quit.
+5. type './game' .
 
-6. this is a simple thing don't except more guys.
+6.keys a,s,d,w and q for quit.
+
+7. this is a simple thing don't except more guys.
 
 
 	or 
 
 just run the run_game(this is only for windows)
-
+else(mac) just follow from the 3rd step.
 
 try this out.
 
