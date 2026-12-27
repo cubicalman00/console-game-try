@@ -26,6 +26,10 @@ requirements:
 just run the run_game(this is only for windows)
 else(mac) just follow from the 3rd step.
 
+
+8. finally do some ctrl + '-' atleast 6 or 7 times
+
+
 try this out.
 
 Thank You.
